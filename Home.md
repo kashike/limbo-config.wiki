@@ -1,1 +1,1 @@
-Welcome to the limbo-config wiki!
+If an issue is encountered or a feature is desired please open an issue at https://github.com/KyoriPowered/limbo.
