@@ -16,3 +16,5 @@ __**RedProtect**__: https://discord.gg/RyEVJC3
 =>
 __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
+__**Simon Flash (TeslaPowered, CmdControl, ActiveTime)**__: https://discord.gg/4wayq37
+=>
