@@ -1,6 +1,7 @@
-# Plugin Discord List
+# Sponge Plugin Discord List
 
-This is a list of all (or all that I know of) single plugin or single author/group discord servers in the Sponge plugin community.
+To add your server to this list, please apply in the _#discord_ channel on the SpongePowered Discord server.
+
 **If a widget shows "widget disabled" this just means the server owner does not have the widget enabled, not that the server is down. If you are the server owner, see the footnote.**
 
 _Inspired by the [Mod Discord Masterlist](https://gist.github.com/tterrag1098/c5aa9e3975abf941220417e420722aa3) maintained by the [Modded Minecraft Discord](https://discord.gg/moddedmc)._
