@@ -18,3 +18,5 @@ __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
 __**Simon Flash (TeslaPowered, CmdControl, ActiveTime)**__: https://discord.gg/4wayq37
 =>
+__**GWMDevelopments (GWMCrates, GWMAutoResetMine, Simple Scavenger, ViewAPI)**__: https://discord.gg/3me9ees
+=>
