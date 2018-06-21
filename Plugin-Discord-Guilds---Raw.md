@@ -8,6 +8,8 @@ __**GriefPrevention**__: https://discord.gg/jy4FQDz
 =>
 __**GWMDevelopments (GWMCrates, GWMAutoResetMine, Simple Scavenger, ViewAPI)**__: https://discord.gg/3me9ees
 =>
+__**IchorPowered (Guardian, Latch)**__: https://discord.gg/V2PFPkn
+=>
 __**LuckPerms**__: https://discord.gg/W3FzxHA
 =>
 __**Nucleus**__: https://discord.gg/A9QHG5H
