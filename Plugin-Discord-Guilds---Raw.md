@@ -2,7 +2,7 @@ __**SpongePowered**__: https://discord.gg/PtaGRAs
 =>
 __**Forge**__: https://discord.gg/UvedJ9m
 =>
-__**Aura Development Team (AuraSunDial, BungeeChat)**__: https://discord.gg/7ZRrzVg
+__**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://discord.gg/7ZRrzVg
 =>
 __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
