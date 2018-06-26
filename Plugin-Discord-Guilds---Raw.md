@@ -4,6 +4,8 @@ __**Forge**__: https://discord.gg/UvedJ9m
 =>
 __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://discord.gg/7ZRrzVg
 =>
+__**codeHusky (HuskyCrates, HuskyUI)**__: https://discord.gg/FSETtcx
+=>
 __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
 __**GriefPrevention**__: https://discord.gg/jy4FQDz
