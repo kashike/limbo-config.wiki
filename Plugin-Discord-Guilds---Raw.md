@@ -2,6 +2,8 @@ __**SpongePowered**__: https://discord.gg/PtaGRAs
 =>
 __**Forge**__: https://discord.gg/UvedJ9m
 =>
+__**Aura Development Team (AuraSunDial, BungeeChat)**__: https://discord.gg/7ZRrzVg
+=>
 __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
 __**GriefPrevention**__: https://discord.gg/jy4FQDz
@@ -9,6 +11,8 @@ __**GriefPrevention**__: https://discord.gg/jy4FQDz
 __**GWMDevelopments (GWMCrates, GWMAutoResetMine, Simple Scavenger, ViewAPI)**__: https://discord.gg/3me9ees
 =>
 __**IchorPowered (Guardian, Latch)**__: https://discord.gg/V2PFPkn
+=>
+__**LanternPowered**__: https://discord.gg/ArSrsuU
 =>
 __**LuckPerms**__: https://discord.gg/W3FzxHA
 =>
