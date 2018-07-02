@@ -5,18 +5,22 @@ You can now do the following in issues: `~move to <target>`, where `<target>` is
   - `common` or `sc`: move to SpongeCommon
   - `forge` or `sf`: move to SpongeForge
   - `vanilla` or `sv`: move to SpongeVanilla
+  - `configurate`: move to configurate
 - on the `SpongeCommon` repository:
   - `api` or `sa`: move to SpongeAPI
   - `forge` or `sf`: move to SpongeForge
   - `vanilla` or `sv`: move to SpongeVanilla
+  - `configurate`: move to configurate
 - on the `SpongeForge` repository:
   - `api` or `sa`: move to SpongeAPI
   - `common` or `sc`: move to SpongeCommon
   - `vanilla` or `sv`: move to SpongeVanilla
+  - `configurate`: move to configurate
 - on the `SpongeVanilla` repository:
   - `api` or `sa`: move to SpongeAPI
   - `common` or `sc`: move to SpongeCommon
   - `forge` or `sf`: move to SpongeForge
+  - `configurate`: move to configurate
 
 (example: `~move to sf`)
 
