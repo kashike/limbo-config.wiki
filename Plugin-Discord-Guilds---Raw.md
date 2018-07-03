@@ -18,6 +18,8 @@ __**LanternPowered**__: https://discord.gg/ArSrsuU
 =>
 __**LuckPerms**__: https://discord.gg/W3FzxHA
 =>
+__**MagiBridge**__: https://discord.gg/YttMwEr
+=>
 __**Nucleus**__: https://discord.gg/A9QHG5H
 =>
 __**RandomByte (Holograms, Lottery, CommandUtils)**__: https://discord.gg/YrecCft
