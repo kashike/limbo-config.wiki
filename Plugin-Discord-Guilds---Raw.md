@@ -1,6 +1,8 @@
 __**SpongePowered**__: https://discord.gg/PtaGRAs
 =>
 __**Forge**__: https://discord.gg/UvedJ9m
+==>
+__**A'therys**__: https://discord.gg/TYWvzME
 =>
 __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://discord.gg/7ZRrzVg
 =>
@@ -20,7 +22,11 @@ __**LuckPerms**__: https://discord.gg/W3FzxHA
 =>
 __**MagiBridge**__: https://discord.gg/YttMwEr
 =>
+__**MMC Plugins**__: https://discord.gg/DFEQ5KN
+=>
 __**Nucleus**__: https://discord.gg/A9QHG5H
+=>
+__**Player Analytics**__: https://discord.gg/yXKmjzT
 =>
 __**RandomByte (Holograms, Lottery, CommandUtils)**__: https://discord.gg/YrecCft
 =>
