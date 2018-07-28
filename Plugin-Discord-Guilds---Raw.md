@@ -2,6 +2,8 @@ __**SpongePowered**__: https://discord.gg/PtaGRAs
 =>
 __**Forge**__: https://discord.gg/UvedJ9m
 =>
+__**Minecraft Dev for IntelliJ**__: https://discord.gg/j6UNcfr
+=>
 __**A'therys**__: https://discord.gg/TYWvzME
 =>
 __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://discord.gg/7ZRrzVg
