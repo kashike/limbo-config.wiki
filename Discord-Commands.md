@@ -6,8 +6,8 @@ This command is only available to staff.
   - `staff`: all staff
   - `developer` or `developers`: core developers
   - `ore`: all ore staff
-  - `ore developer` or `ore developers`: all ore developers
-  - `ore reviewer` or `ore reviewers`: all ore reviewers
+  - `ore-developer` or `ore-developers`: all ore developers
+  - `ore-reviewer` or `ore-reviewers`: all ore reviewers
 - `<message...>` is your message
 
 **Example**: `~ping staff Hello, world!`
