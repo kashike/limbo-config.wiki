@@ -6,7 +6,7 @@ __**Minecraft Dev for IntelliJ**__: https://discord.gg/j6UNcfr
 =>
 __**A'therys**__: https://discord.gg/TYWvzME
 =>
-__**Almura**__: https://discord.gg/MEN8W5r
+__**Almura**__: https://discord.gg/JCUkrRk
 =>
 __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://discord.gg/7ZRrzVg
 =>
