@@ -5,6 +5,7 @@ This command is only available to staff.
 - `<role>` is one of:
   - `staff`: all staff
   - `developer` or `developers`: core developers
+  - `sysadmin` or `sysadmins`: system administrators
   - `ore`: all ore staff
   - `ore-developer` or `ore-developers`: all ore developers
   - `ore-reviewer` or `ore-reviewers`: all ore reviewers
