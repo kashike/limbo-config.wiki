@@ -14,6 +14,8 @@ __**codeHusky (HuskyCrates, HuskyUI)**__: https://discord.gg/FSETtcx
 =>
 __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
+__**GLM (WebGL Map)**__: https://discord.gg/AzVuvtz
+=>
 __**GriefPrevention**__: https://discord.gg/jy4FQDz
 =>
 __**GWMDevelopments (GWMCrates, GWMAutoResetMine, Simple Scavenger, ViewAPI)**__: https://discord.gg/3me9ees
