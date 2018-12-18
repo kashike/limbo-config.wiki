@@ -4,6 +4,8 @@ __**Forge**__: https://discord.gg/UvedJ9m
 =>
 __**Minecraft Dev for IntelliJ**__: https://discord.gg/j6UNcfr
 =>
+__**EngineHub**__: https://discord.gg/wvneRVm
+=>
 __**A'therys**__: https://discord.gg/TYWvzME
 =>
 __**Almura**__: https://discord.gg/JCUkrRk
@@ -34,7 +36,7 @@ __**Nucleus**__: https://discord.gg/A9QHG5H
 =>
 __**Player Analytics**__: https://discord.gg/yXKmjzT
 =>
-__**RandomByte (Holograms, Lottery, CommandUtils)**__: https://discord.gg/YrecCft
+__**RandomByte (Holograms, Lottery, CommandUtils)**__: https://discord.gg/ZHZ9Z8T
 =>
 __**RedProtect**__: https://discord.gg/RyEVJC3
 =>
