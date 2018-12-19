@@ -4,8 +4,6 @@ __**Forge**__: https://discord.gg/UvedJ9m
 =>
 __**Minecraft Dev for IntelliJ**__: https://discord.gg/j6UNcfr
 =>
-__**EngineHub**__: https://discord.gg/wvneRVm
-=>
 __**A'therys**__: https://discord.gg/TYWvzME
 =>
 __**Almura**__: https://discord.gg/JCUkrRk
@@ -15,6 +13,8 @@ __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://
 __**codeHusky (HuskyCrates, HuskyUI)**__: https://discord.gg/FSETtcx
 =>
 __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
+=>
+__**EngineHub (WorldEdit, WorldGuard, CraftBook)**__: https://discord.gg/wvneRVm
 =>
 __**GLM (WebGL Map)**__: https://discord.gg/AzVuvtz
 =>
