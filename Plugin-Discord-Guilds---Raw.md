@@ -16,6 +16,8 @@ __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
 __**EngineHub (WorldEdit, WorldGuard, CraftBook)**__: https://discord.gg/wvneRVm
 =>
+__**FabioZumbi12 (RedProtect, UltimateChat)**__: https://discord.gg/VHTwk53
+=>
 __**GLM (WebGL Map)**__: https://discord.gg/AzVuvtz
 =>
 __**GriefPrevention**__: https://discord.gg/jy4FQDz
@@ -38,9 +40,5 @@ __**Player Analytics**__: https://discord.gg/yXKmjzT
 =>
 __**RandomByte (Holograms, Lottery, CommandUtils)**__: https://discord.gg/ZHZ9Z8T
 =>
-__**RedProtect**__: https://discord.gg/RyEVJC3
-=>
 __**Simon Flash (TeslaPowered, CmdControl, ActiveTime)**__: https://discord.gg/4wayq37
-=>
-__**UltimateChat**__: https://discord.gg/YWmGSHs
 =>
