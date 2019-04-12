@@ -12,7 +12,11 @@ __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://
 =>
 __**codeHusky (HuskyCrates, HuskyUI)**__: https://discord.gg/FSETtcx
 =>
+__**CraftingStore**__: https://discord.gg/jcENzm8
+=>
 __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
+=>
+__**Echo Dev Hub (PokeTeams, EchoShop)**__: https://discord.gg/2uuqeJV
 =>
 __**EngineHub (WorldEdit, WorldGuard, CraftBook)**__: https://discord.gg/wvneRVm
 =>
