@@ -16,7 +16,7 @@ __**CraftingStore**__: https://discord.gg/jcENzm8
 =>
 __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
-__**Echo Dev Hub (PokeTeams, EchoShop)**__: https://discord.gg/2uuqeJV
+__**Echo Dev Hub (PokeTeams, EchoShop)**__: https://discord.gg/jcENzm8
 =>
 __**EngineHub (WorldEdit, WorldGuard, CraftBook)**__: https://discord.gg/wvneRVm
 =>
