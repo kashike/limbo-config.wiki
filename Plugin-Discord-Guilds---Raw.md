@@ -1,4 +1,4 @@
-__**SpongePowered**__: https://discord.gg/PtaGRAs
+__**SpongePowered**__: https://discord.gg/sponge
 =>
 __**Forge**__: https://discord.gg/UvedJ9m
 =>
@@ -32,7 +32,7 @@ __**IchorPowered (Guardian, Latch)**__: https://discord.gg/V2PFPkn
 =>
 __**LanternPowered**__: https://discord.gg/ArSrsuU
 =>
-__**LuckPerms**__: https://discord.gg/W3FzxHA
+__**LuckPerms**__: https://discord.gg/luckperms
 =>
 __**MagiBridge**__: https://discord.gg/YttMwEr
 =>
