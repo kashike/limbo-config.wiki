@@ -20,6 +20,8 @@ __**Echo Dev Hub (PokeTeams, EchoShop)**__: https://discord.gg/2uuqeJV
 =>
 __**EngineHub (WorldEdit, WorldGuard, CraftBook)**__: https://discord.gg/wvneRVm
 =>
+__**EpicBanItem Team (EpicBanItem, VirtualChest)**__: https://discord.gg/TftabgG
+=>
 __**FabioZumbi12 (RedProtect, UltimateChat)**__: https://discord.gg/VHTwk53
 =>
 __**GLM (WebGL Map)**__: https://discord.gg/AzVuvtz
