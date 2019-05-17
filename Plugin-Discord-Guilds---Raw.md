@@ -24,6 +24,8 @@ __**EpicBanItem Team (EpicBanItem, VirtualChest)**__: https://discord.gg/TftabgG
 =>
 __**FabioZumbi12 (RedProtect, UltimateChat)**__: https://discord.gg/VHTwk53
 =>
+__**Frontier (ArvenCore, ArvenPerms, doot)**__: https://discord.gg/4pvWTc8
+=>
 __**GLM (WebGL Map)**__: https://discord.gg/AzVuvtz
 =>
 __**GriefPrevention**__: https://discord.gg/jy4FQDz
