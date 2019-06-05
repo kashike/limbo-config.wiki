@@ -18,7 +18,7 @@ __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
 __**Echo Dev Hub (PokeTeams, EchoShop)**__: https://discord.gg/2uuqeJV
 =>
-__**EngineHub (WorldEdit, WorldGuard, CraftBook)**__: https://discord.gg/wvneRVm
+__**EngineHub (WorldEdit, WorldGuard, CraftBook)**__: https://discord.gg/enginehub
 =>
 __**EpicBanItem Team (EpicBanItem, VirtualChest)**__: https://discord.gg/TftabgG
 =>
