@@ -34,7 +34,7 @@ __**GLM (WebGL Map)**__: https://discord.gg/AzVuvtz
 =>
 __**GriefPrevention**__: https://discord.gg/jy4FQDz
 =>
-__**GWMDevelopments (GWMCrates, GWMAutoResetMine, Simple Scavenger, ViewAPI)**__: https://discord.gg/3me9ees
+__**GWMDevelopments (AutoMines, Cosmetics, GWMCrates, Simple Scavenger, ViewAPI)**__: https://discord.gg/3me9ees
 =>
 __**IchorPowered (Guardian, Latch)**__: https://discord.gg/V2PFPkn
 =>
