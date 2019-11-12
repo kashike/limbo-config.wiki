@@ -46,6 +46,8 @@ __**MagiBridge**__: https://discord.gg/YttMwEr
 =>
 __**MMC Plugins**__: https://discord.gg/DFEQ5KN
 =>
+__**Movecraft for Sponge**__: https://discord.gg/j9AxbRk
+=>
 __**Nucleus**__: https://discord.gg/A9QHG5H
 =>
 __**Player Analytics**__: https://discord.gg/yXKmjzT
