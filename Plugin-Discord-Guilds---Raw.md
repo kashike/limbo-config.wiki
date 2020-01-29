@@ -12,6 +12,8 @@ __**Almura**__: https://discord.gg/JCUkrRk
 =>
 __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://discord.gg/7ZRrzVg
 =>
+__**bStats**__: https://discord.gg/qTXtXuf
+=>
 __**codeHusky (HuskyCrates, HuskyUI)**__: https://discord.gg/FSETtcx
 =>
 __**CraftingStore**__: https://discord.gg/jcENzm8
@@ -21,6 +23,8 @@ __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 __**DosMike (VillagerShops, Warcraft MC, Lockette, Brotkasten)**__: https://discord.gg/E592Gdu
 =>
 __**Echo Dev Hub (PokeTeams, CreativeControl, VoteParty)**__: https://discord.gg/2uuqeJV
+=>
+__**eirikh1996's plugins (Structure Boxes)**__: http://discord.gg/YVgA8qf
 =>
 __**EngineHub (WorldEdit, WorldGuard, CraftBook)**__: https://discord.gg/enginehub
 =>
