@@ -22,8 +22,6 @@ __**DevOnTheRocks (SkyClaims)**__: https://discord.gg/EkVQycV
 =>
 __**DosMike (VillagerShops, Warcraft MC, Lockette, Brotkasten)**__: https://discord.gg/E592Gdu
 =>
-__**Echo Dev Hub (PokeTeams, CreativeControl, VoteParty)**__: https://discord.gg/2uuqeJV
-=>
 __**eirikh1996's plugins (Structure Boxes)**__: http://discord.gg/YVgA8qf
 =>
 __**EngineHub (WorldEdit, WorldGuard, CraftBook)**__: https://discord.gg/enginehub
