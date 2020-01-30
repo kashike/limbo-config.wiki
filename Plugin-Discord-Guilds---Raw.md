@@ -54,6 +54,8 @@ __**MSDev (MSDataSync)**__: https://discord.gg/9wnvCyy
 =>
 __**Nucleus**__: https://discord.gg/A9QHG5H
 =>
+__**Phyl's Stuff (CatClearLag, Market)**__: https://discord.gg/yUJc9G7
+=>
 __**Player Analytics**__: https://discord.gg/yXKmjzT
 =>
 __**RandomByte (Holograms, Lottery, CommandUtils)**__: https://discord.gg/ZHZ9Z8T
