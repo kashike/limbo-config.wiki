@@ -10,6 +10,8 @@ __**A'therys**__: https://discord.gg/TYWvzME
 =>
 __**Almura**__: https://discord.gg/JCUkrRk
 =>
+__**AnvilPowered (MSDataSync)**__: https://discord.gg/8RUzuwu
+=>
 __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://discord.gg/7ZRrzVg
 =>
 __**bStats**__: https://discord.gg/qTXtXuf
@@ -49,8 +51,6 @@ __**MagiBridge**__: https://discord.gg/YttMwEr
 __**MMC Plugins**__: https://discord.gg/DFEQ5KN
 =>
 __**Movecraft for Sponge**__: https://discord.gg/j9AxbRk
-=>
-__**AnvilPowered (MSDataSync)**__: https://discord.gg/8RUzuwu
 =>
 __**Nucleus**__: https://discord.gg/A9QHG5H
 =>
