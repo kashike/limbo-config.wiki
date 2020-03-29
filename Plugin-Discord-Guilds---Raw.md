@@ -10,7 +10,7 @@ __**A'therys**__: https://discord.gg/TYWvzME
 =>
 __**Almura**__: https://discord.gg/JCUkrRk
 =>
-__**AnvilPowered (MSDataSync)**__: https://discord.gg/8RUzuwu
+__**AnvilPowered**__: https://discord.gg/8RUzuwu
 =>
 __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://discord.gg/7ZRrzVg
 =>
