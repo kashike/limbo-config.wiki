@@ -60,5 +60,7 @@ __**Player Analytics**__: https://discord.gg/yXKmjzT
 =>
 __**RandomByte (Holograms, Lottery, CommandUtils)**__: https://discord.gg/ZHZ9Z8T
 =>
+__**Scryptix Development (Brush Tooltips, Heads Evolved, ModularWiki)**__: https://discord.gg/fYzQrGS
+=>
 __**Simon Flash (TeslaPowered, CmdControl, ActiveTime)**__: https://discord.gg/4wayq37
 =>
