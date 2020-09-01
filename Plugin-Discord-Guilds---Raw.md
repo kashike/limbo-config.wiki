@@ -16,6 +16,8 @@ __**AnvilPowered**__: https://discord.gg/8RUzuwu
 =>
 __**Aura Development Team (AuraSunDial, BungeeChat, InventorySync)**__: https://discord.gg/7ZRrzVg
 =>
+__**BlockyArena**__: https://discord.gg/hZHegaa
+=>
 __**bStats**__: https://discord.gg/qTXtXuf
 =>
 __**codeHusky (HuskyCrates, HuskyUI)**__: https://discord.gg/FSETtcx
