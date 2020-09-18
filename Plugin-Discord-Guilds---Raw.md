@@ -20,6 +20,8 @@ __**BlockyArena**__: https://discord.gg/hZHegaa
 =>
 __**bStats**__: https://discord.gg/qTXtXuf
 =>
+__**BlueMap**__: https://discord.gg/zmkyJa3
+=>
 __**codeHusky (HuskyCrates, HuskyUI)**__: https://discord.gg/FSETtcx
 =>
 __**CraftingStore**__: https://discord.gg/jcENzm8
