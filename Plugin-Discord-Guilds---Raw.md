@@ -70,3 +70,6 @@ __**Scryptix Development (Brush Tooltips, Heads Evolved, ModularWiki)**__: https
 =>
 __**Simon Flash (TeslaPowered, CmdControl, ActiveTime)**__: https://discord.gg/4wayq37
 =>
+__**Spirit's Plugin Corner (LuckySpongeBlock, PixelmonShiny)**__: https://discord.gg/cHDaC5UEVx
+=>
+__**(Unofficial) Community Sponge Plugin Support (Any old unsupported plugin)**__: https://discord.gg/f4Sbt8KfXx
