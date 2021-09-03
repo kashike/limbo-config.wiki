@@ -38,11 +38,9 @@ __**EpicBanItem Team (EpicBanItem, VirtualChest)**__: https://discord.gg/TftabgG
 =>
 __**FabioZumbi12 (RedProtect, UltimateChat)**__: https://discord.gg/VHTwk53
 =>
-__**Frontier (ArvenCore, ArvenPerms, doot)**__: https://discord.gg/4pvWTc8
+__**Fish Development (FishPass)**__: https://discord.gg/T9GNpMdw65
 =>
 __**GLM (WebGL Map)**__: https://discord.gg/AzVuvtz
-=>
-__**GriefPrevention**__: https://discord.gg/jy4FQDz
 =>
 __**GWMDevelopments (AutoMines, Cosmetics, GWMCrates, Simple Scavenger, ViewAPI)**__: https://discord.gg/3me9ees
 =>
@@ -65,6 +63,10 @@ __**Phyl's Stuff (CatClearLag, Market)**__: https://discord.gg/yUJc9G7
 __**Player Analytics**__: https://discord.gg/yXKmjzT
 =>
 __**RandomByte (Holograms, Lottery, CommandUtils)**__: https://discord.gg/ZHZ9Z8T
+=>
+__**Res Italica Plugins (ItalicaClearLag)**__: https://discord.gg/2GPtFdvagR
+=>
+__**RocketPlugins (RocketJoin)**__: https://discord.gg/ZXM2Az8
 =>
 __**Scryptix Development (Brush Tooltips, Heads Evolved, ModularWiki)**__: https://discord.gg/fYzQrGS
 =>
