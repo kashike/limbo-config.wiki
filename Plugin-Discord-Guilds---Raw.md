@@ -38,7 +38,7 @@ __**EpicBanItem Team (EpicBanItem, VirtualChest)**__: https://discord.gg/TftabgG
 =>
 __**FabioZumbi12 (RedProtect, UltimateChat)**__: https://discord.gg/VHTwk53
 =>
-__**Fish Development (FishPass)**__: https://discord.gg/T9GNpMdw65
+__**Fish Development (FishBuilder, FishPass)**__: https://discord.gg/T9GNpMdw65
 =>
 __**GLM (WebGL Map)**__: https://discord.gg/AzVuvtz
 =>
